@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>520礼物</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      /* 樱花背景图 */
+      background: url("img/bg.png") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Microsoft Yahei", sans-serif;
+      overflow: hidden;
+    }
+
+    /* 礼物图标容器 */
+    .gift-box  {
+      width: 180px;
+      height: 180px;
+      cursor: pointer;
+      transition: transform 0.2s;
+      /* 晃动动画 */
+      animation: shake 0.8s ease-in-out infinite alternate;
+    }
+
+    /* 晃动动画 */
+    @keyframes shake {
+      from {
+        transform: rotate(-8deg);
+      }
+      to {
+        transform: rotate(8deg);
+      }
+    }
+
+    /* 点击轻微缩小 */
+    .gift-box:active {
+      transform: scale(0.52);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 点击跳转到 index.html -->
+  <a href="index.html ">
+    <img
+     style="background: transparent !important;"
+      class="gift-box"
+      src="img/gift.gif"
+      alt="生日礼物"
+    />
+  </a >
+</body>
+</html>
